@@ -1,4 +1,4 @@
-### venus-job 是基于xxl-job（感谢xxl-job）
+### venus-job内核是基于xxl-job（感谢xxl-job），界面重新设计
 
 #### 1.在项目使用过程中，我们添加了命名空间管理，通过命名空间管理执行器
 
